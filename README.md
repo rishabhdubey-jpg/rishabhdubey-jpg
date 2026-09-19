@@ -9,7 +9,7 @@
 
 ## 💫 About Me:
 - 🎓 Engineering student passionate about programming  
-- 💻 Working with **C, C++, Python, HTML & CSS**  
+- 💻 Working with **C, C++, Python, HTML, CSS, JS**  
 - 🎯 Focused on **strong fundamentals and clean logic**  
 - 🚀 Learning → Building → Improving  
 - 📫 How to reach me: open to collaborations — add contact links below
@@ -27,9 +27,9 @@
 - TheZora - A Studio Management Software | Seamless Management | Face-Rec
 - Snake Game — Writing cleaner, more structured JavaScript Connecting logic with UI effectively.
 - Web App - Automated Attendance System for Rural Areas
-- Netflix Clone
-- UltraEdit Clone
-
+- Netflix's Clone
+- UltraEdit's Clone
+- Spotify's Clone
 ---
 
 ## 📈 Contribution Graph:
