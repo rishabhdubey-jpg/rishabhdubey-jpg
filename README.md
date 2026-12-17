@@ -39,7 +39,7 @@
 
 ### 📈 Contribution Graph
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rishabhdubey-jpg&theme=tokyo-night&area=true&hide_border=true" alt="Rishabh's GitHub Activity Graph" />
+  <img src="https://streak-stats.demolab.com?user=rishabhdubey-jpg&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
