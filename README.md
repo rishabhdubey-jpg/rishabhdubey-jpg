@@ -17,7 +17,7 @@
 
 ### 🛠️ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,express,mongodb,js,python,cpp,c,git,github,vercel,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,express,mongodb,js,python,cpp,c,git,github,vercel,vscode&theme=dark&perline=7" />
 </p>
 
 ---
@@ -37,7 +37,7 @@
 
 ---
 
-### 📈 Contribution Graph
+### 🔥 GitHub Streak
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=rishabhdubey-jpg&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
